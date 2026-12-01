@@ -13,6 +13,7 @@
 # LabRole do LabInstanceProfile). Se algo falhar, o log fica em
 # /var/log/qc-rag-bootstrap.log e o /health nao responde, entao o Target Group
 # marca a EC2 como unhealthy e o smoke reprova com o motivo.
+
 set -euo pipefail
 exec > >(tee -a /var/log/qc-rag-bootstrap.log) 2>&1
 echo "qc-rag bootstrap: inicio $(date -Is) ambiente=${ambiente} release=${release_id}"

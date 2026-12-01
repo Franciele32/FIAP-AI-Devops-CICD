@@ -107,7 +107,7 @@ resource "aws_lb_listener" "web" {
 # escala a frota para cima ou para baixo num unico apply. As instancias sao
 # distribuidas entre as subnets elegiveis (AZs distintas) com element().
 resource "aws_instance" "web" {
-  count = 2
+  count = 3
 
   instance_type          = var.instance_type
   ami                    = data.aws_ami.amazon_linux.id
